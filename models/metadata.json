@@ -1,0 +1,75 @@
+{
+  "target": "median_house_value",
+  "features": [
+    "longitude",
+    "latitude",
+    "housing_median_age",
+    "total_rooms",
+    "total_bedrooms",
+    "population",
+    "households",
+    "median_income",
+    "ocean_proximity"
+  ],
+  "numeric_ranges": {
+    "longitude": [
+      -124.35,
+      -118.49,
+      -114.31
+    ],
+    "latitude": [
+      32.54,
+      34.27,
+      41.95
+    ],
+    "housing_median_age": [
+      1.0,
+      28.0,
+      52.0
+    ],
+    "total_rooms": [
+      2.0,
+      2114.0,
+      39320.0
+    ],
+    "total_bedrooms": [
+      2.0,
+      438.0,
+      6445.0
+    ],
+    "population": [
+      3.0,
+      1184.0,
+      28566.0
+    ],
+    "households": [
+      2.0,
+      412.0,
+      6082.0
+    ],
+    "median_income": [
+      0.4999,
+      3.4432,
+      15.0001
+    ]
+  },
+  "categorical_values": {
+    "ocean_proximity": [
+      "<1H OCEAN",
+      "INLAND",
+      "ISLAND",
+      "NEAR BAY",
+      "NEAR OCEAN"
+    ]
+  },
+  "best_params": {
+    "model__learning_rate": 0.1,
+    "model__max_depth": 5,
+    "model__n_estimators": 400
+  },
+  "test_metrics": {
+    "RMSE": 43390.75967623134,
+    "MAE": 29459.240877630345,
+    "R2": 0.8111679698456064
+  }
+}
