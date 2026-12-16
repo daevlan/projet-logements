@@ -93,10 +93,6 @@ Deux onglets :
 1. **Saisie manuelle** : renseigner les caractéristiques du logement, puis cliquer sur « Prédire le prix ». L'application affiche le prix prédit et un graphique SHAP qui explique la prédiction.
 2. **Fichier CSV** : téléverser un fichier avec les colonnes attendues (par exemple `data/processed/test.csv`) pour obtenir une prédiction par ligne, puis télécharger les résultats.
 
-<!-- Ajouter une capture dans figures/app_capture.png puis retirer les marqueurs de commentaire :
-![Capture de l'application](figures/app_capture.png)
--->
-
 ## Reproduire l'entraînement
 
 Pour régénérer les données découpées, le modèle et les figures, exécuter les notebooks **dans l'ordre**, depuis le dossier `notebooks/` :
@@ -114,7 +110,7 @@ Lien : **À COMPLÉTER**.
 ## Limites
 
 - Les données sont des moyennes par quartier (pas des logements individuels) et datent de 1990.
-- Le modèle sous-estime les prix très élevés, et quelques lignes à 500 000 USD exacts sont restées dans les données après le nettoyage.
+- Le modèle sous-estime les prix très élevés, et 27 quartiers à 500 000 USD exacts sont restés dans les données après le nettoyage.
 - Le Random Forest n'a pas été réglé, donc la comparaison finale entre modèles n'est pas parfaitement équitable.
 
 ## Équipe
