@@ -1,9 +1,19 @@
 # Prédiction du prix des logements en Californie
 
-Projet final du cours **Python Advanced AI Libraries**.
-Cas choisi : **machine learning classique sur données tabulaires (régression)**.
+Projet final du cours **Python Avancé & Librairies IA**.
+Cas choisi : **Machine Learning classique sur données tabulaires (régression)**.
 
 Le projet prédit le prix médian d'un quartier californien à partir de ses caractéristiques (revenu médian, position géographique, proximité de l'océan, etc.), explique chaque prédiction avec SHAP et propose une application web Streamlit.
+
+## Équipe
+
+| N° | Membre |
+|----|--------|
+| 1 | Sita FAYAMA |
+| 2 | Feuzane OUATTARA |
+| 3 | Cheick BAMBA |
+| 4 | Xavier OLAMA |
+| 5 | Nolan CLEMENT |
 
 ## Jeu de données
 
@@ -57,7 +67,7 @@ projet-logements/
 
 ## Installation
 
-Prérequis : Python 3.10 ou plus récent.
+Prérequis : Python 3.12 ou plus récent (version minimale exigée par numpy, scikit-learn et shap dans les versions de `requirements.txt`).
 
 ```bash
 git clone https://github.com/daevlan/projet-logements.git
@@ -112,13 +122,3 @@ Lien : **À COMPLÉTER**.
 - Les données sont des moyennes par quartier (pas des logements individuels) et datent de 1990.
 - Le modèle sous-estime les prix très élevés, et 27 quartiers à 500 000 USD exacts sont restés dans les données après le nettoyage.
 - Le Random Forest n'a pas été réglé, donc la comparaison finale entre modèles n'est pas parfaitement équitable.
-
-## Équipe
-
-| N° | Prénom | Nom |
-|----|--------|-----|
-| 1 | Sita | FAYAMA |
-| 2 | Feuzane | OUATTARA |
-| 3 | Cheick | BAMBA |
-| 4 | Xavier | OLAMA |
-| 5 | Nolan | CLEMENT |
