@@ -1,9 +1,6 @@
-"""Application Streamlit : prédiction du prix médian d'un logement.
+"""Application Streamlit de prédiction du prix médian d'un logement.
 
-L'application CHARGE le pipeline sauvegardé dans le notebook 2.
-Elle ne réentraîne jamais le modèle.
-
-Lancer : streamlit run app.py
+Chargement du pipeline sauvegardé par le notebook 2, sans réentraînement du modèle.
 """
 import json
 from pathlib import Path
@@ -60,7 +57,7 @@ def explain(row: pd.DataFrame):
     values = shap.TreeExplainer(model)(X)
     values.feature_names = names
 
-    # Afficher les valeurs saisies au lieu des valeurs normalisées
+    # Affichage des valeurs saisies plutôt que des valeurs normalisées
     num_cols = [c for c in FEATURES if c not in CAT_VALUES]
     shown = X.copy()
     shown[0, :len(num_cols)] = row[num_cols].iloc[0].to_numpy(dtype=float)
