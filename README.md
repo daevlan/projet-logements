@@ -113,9 +113,11 @@ Pour régénérer les données découpées, le modèle et les figures, exécuter
 
 Les fichiers `models/` et `data/processed/` sont déjà fournis : l'application fonctionne sans relancer les notebooks.
 
-## Vidéo de démonstration
+## Vidéo de présentation
 
-Lien : **À COMPLÉTER**.
+Lien : https://youtu.be/87AQUZbbRgY
+
+La vidéo est disponible en français et propose des sous-titres en français et en anglais, sélectionnables dans les paramètres du lecteur YouTube (Paramètres ⚙️ → Sous-titres).
 
 ## Limites
 
